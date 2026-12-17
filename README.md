@@ -112,7 +112,7 @@ PDD（并行解码）加速不能靠普通的 LoRA 加载器读取，必须安�
 2. 进入 ComfyUI 的自定义节点目录（请根据实际安装路径调整）：
 
    ```bash
-   cd "F:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\custom_nodes"
+    cd "<COMFY_DIR>\custom_nodes"     # <COMFY_DIR> 换成你本机 ComfyUI 根目录
    ```
 3. 克隆官方节点仓库：
 
